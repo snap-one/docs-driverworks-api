@@ -48,4 +48,4 @@ Lehi, UT 84043 USA
 
 [http://www.control4.com][1]
 
-[1]:	www.control4.com
+[1]:	https://www.control4.com
